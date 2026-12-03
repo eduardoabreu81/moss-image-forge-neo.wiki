@@ -31,7 +31,7 @@ If something does not match, the generation stops before anything loads and says
 
 ## How close it is
 
-We used the same four prompts with each encoder, on an RTX 2070 (8 GB): the SFT INT8 checkpoint with the [8-step LoRA](https://huggingface.co/lodestones/MOSS-Image-SFT-8-steps-dmd) at strength 1, Euler, MOSS schedule, 8 steps, CFG 1, 832x1216, seed `2026120201`, empty negative prompt. The 9B is the `qwen3.5_9b_w4a8_gptq` file.
+We used the same four prompts with each encoder: the SFT INT8 checkpoint with the [8-step LoRA](https://huggingface.co/lodestones/MOSS-Image-SFT-8-steps-dmd) at strength 1, Euler, MOSS schedule, 8 steps, CFG 1, 832x1216, seed `2026120201`, empty negative prompt. The 9B is the `qwen3.5_9b_w4a8_gptq` file.
 
 - **The 4B stays closest to the 9B**, as its author found too (0.91 cosine similarity to the 9B's features, against 0.89 for the 2B and 0.86 for the 0.8B)
 - **Simple scenes** come out well with all three
