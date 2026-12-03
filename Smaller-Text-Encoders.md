@@ -4,7 +4,7 @@
 
 ## What you need
 
-- The extension at version **0.1.10** or later
+- The extension at version **0.2.0** or later
 - **[MOSS-Image] Backend** set to **Extension** (the default) under **Settings → Stable Diffusion → MOSS-Image**. Forge's built-in MOSS-Image takes only the 9B
 - One text encoder and **the adapter made for its size**, both in `models/text_encoder`:
 
