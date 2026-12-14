@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/moss-image-forge-neo/releases).
 
+## v0.4.0 - Runs On reForge
+
+- **Works on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), which runs MOSS-Image itself, the extension adds what reForge lacks: the **MOSS** schedule type (upstream's exact grid, which the 4-step LoRA was trained on), layout prompts kept whole with sd-dynamic-prompts and with `#` colors, and [LoRAs per box](https://github.com/eduardoabreu81/moss-image-forge-neo#-loras-per-box), with their settings under **Settings → MOSS-Image**
+- **A layout's `#` colors survive a LoRA tag in the prompt** - with a `<lora:...>` on a line of its own, a layout with palette colors reached the model cut at the first `#`; it now reaches it whole, on Forge Neo too
+- A `#` comment still runs to the end of its line: put LoRA tags before the layout or on a line of their own
+- Forge Neo works as before (same pictures, pixel for pixel, in our checks)
+
 ## v0.3.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones
