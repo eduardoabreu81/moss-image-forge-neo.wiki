@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/moss-image-forge-neo/releases).
 
+## v0.4.1 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.4.0 - Runs On reForge
 
 - **Works on reForge** - on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), which runs MOSS-Image itself, the extension adds what reForge lacks: the **MOSS** schedule type (upstream's exact grid, which the 4-step LoRA was trained on), layout prompts kept whole with sd-dynamic-prompts and with `#` colors, and [LoRAs per box](https://github.com/eduardoabreu81/moss-image-forge-neo#-loras-per-box), with their settings under **Settings → MOSS-Image**
