@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/moss-image-forge-neo/releases).
 
+## v0.4.2 - Clear Message for the Wrong VAE
+
+- **The wrong VAE is named** - a VAE that is not the FLUX.2 autoencoder (FLUX.1's `ae`, or a Qwen-Image / Wan one such as Anima's) no longer stops the generation with `KeyError: 'decoder.conv_in.weight'`: MOSS-Image now says the selected VAE is another one and asks for `flux2-vae.safetensors` under **VAE / Text Encoder**
+
 ## v0.4.1 - Off reForge's Verified List
 
 - **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
